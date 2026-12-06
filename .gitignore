@@ -1,0 +1,40 @@
+# ============================================================
+# PK Trainer Club — o que NÃO sobe pro GitHub (repositório público)
+# O Render instala as dependências e compila tudo de novo lá.
+# ============================================================
+
+# Dependências e caches de ferramenta
+node_modules/
+.bun-cache/
+*.tsbuildinfo*
+
+# Builds e saídas geradas (o Render recompila do zero)
+.space-build/
+.space-build-cvm/
+client/dist/
+client/dist-cvm/
+server/dist/
+deploy-data/
+
+# Banco local de desenvolvimento/teste: NUNCA vai pro GitHub.
+# O banco que vale no ar é o do Neon, que começa zerado.
+app.db
+app.db-journal
+app.db-wal
+app.db-shm
+
+# Arquivos enviados pelos usuários neste ambiente (fotos de perfil etc.)
+blobs/
+
+# Segredos e configuração local: NUNCA vão pro GitHub.
+# No Render, a DATABASE_URL é cadastrada no painel do serviço
+# (ver render.yaml e DEPLOY.md) — nunca em arquivo.
+.env
+.env.*
+!.env.example
+
+# Arquivos internos do ambiente Muse (auditorias, harness, ícone do app)
+audits/
+.harness/
+icon.webp
+.xmds-icon

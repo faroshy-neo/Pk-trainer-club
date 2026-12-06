@@ -1,0 +1,41 @@
+# PK Trainer Club — deploy no Render (site) + Neon (banco PostgreSQL).
+#
+# Como usar: com este arquivo na raiz do repositório no GitHub, no Render
+# escolha "New + → Blueprint" e aponte pro repositório — o Render lê este
+# arquivo e cria o serviço já configurado. Também dá pra criar um
+# "Web Service" manual e copiar os comandos abaixo.
+#
+# Plano gratuito do Render: o site dorme após ~15 min sem uso e demora
+# ~1 min pra acordar no primeiro acesso. O banco fica no Neon (grátis,
+# sem expiração), NUNCA no Postgres do Render (que expira em 30 dias).
+
+services:
+  - type: web
+    name: pk-trainer-club
+    plan: free
+    runtime: node
+    # O projeto usa Bun (é ele quem compila o cliente e roda o servidor
+    # standalone). O runtime "node" do Render não traz o Bun, então o
+    # build instala o Bun pelo npm antes de tudo. O segundo passo troca o
+    # SDK do Muse pelo pacote vendorizado em vendor/ (fora do Muse o
+    # caminho original do SDK não existe).
+    buildCommand: npm install -g bun && bun add ./vendor/space-sdk.tgz && bun run build
+    # deploy/server.ts serve o cliente compilado, responde em /actions
+    # com as mesmas actions do site e ouve na porta da variável PORT,
+    # que o Render define sozinho (não precisa — e não deve — criar a
+    # variável PORT na mão).
+    startCommand: bun deploy/server.ts
+    healthCheckPath: /healthz
+    envVars:
+      # ENDEREÇO DO BANCO NO NEON — a variável mais importante.
+      # Pegue no painel do Neon: projeto → "Connection string" (a versão
+      # "pooled", com sslmode=require no final). Cole aqui no Render.
+      # Sem ela, o servidor sobe com o SQLite local (só serve pra teste
+      # no seu computador; no Render o disco é apagado a cada deploy).
+      - key: DATABASE_URL
+        sync: false
+      # A moderação de fotos por IA NÃO roda neste servidor: as fotos de
+      # perfil não são enviadas pra nenhum serviço externo. A moderação
+      # de texto (palavras proibidas) continua ativa sem nenhuma chave.
+      - key: NODE_ENV
+        value: production
