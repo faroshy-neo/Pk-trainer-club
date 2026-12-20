@@ -4,13 +4,13 @@
 !include "MUI2.nsh"
 
 !define APP_NAME "PK Trainer Center"
-!define APP_VERSION "2.4.0"
+!define APP_VERSION "2.4.1"
 !define APP_PUBLISHER "SatuStudios"
 !define APP_EXE "PK Trainer Center.exe"
 !define SRC_DIR "dist\win-unpacked"
 
 Name "${APP_NAME}"
-OutFile "PK-Trainer-Center-Setup-2.4.0.exe"
+OutFile "PK-Trainer-Center-Setup-2.4.1.exe"
 InstallDir "$PROGRAMFILES64\${APP_NAME}"
 InstallDirRegKey HKLM "Software\${APP_NAME}" "InstallDir"
 RequestExecutionLevel admin
