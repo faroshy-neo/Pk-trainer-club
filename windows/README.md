@@ -1,6 +1,6 @@
 # PK Trainer Center — Windows (.exe)
 
-App desktop Windows (Electron) do PK Trainer Center, versão **2.4.1**,
+App desktop Windows (Electron) do PK Trainer Center, versão **2.4.2**,
 sincronizado com o site publicado em 2026-12-20.
 
 ## O que tem aqui
@@ -15,14 +15,12 @@ sincronizado com o site publicado em 2026-12-20.
 
 O `app.html` (o site exportado num arquivo único, ~38 MB) **não** fica no
 repositório; ele vai embutido no instalador publicado na release
-[v2.4.1](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.4.1).
+[v2.4.2](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.4.2).
 
-## Novidade da 2.4.1
+## Novidade da 2.4.2
 
-Diário de viagem paginado da trilogia Legacy (Yellow, Crystal e Emerald
-Legacy), somado ao diário Gen 1–9 da 2.4.0: capítulo por ginásio/trecho,
-checklist marcável salvo, cartão do líder/Elite/campeão com time, níveis
-e golpes, botão "Venci" sincronizado com o Checkpoint e NPCs especiais.
+Tutorial de Day Care por jogo na aba Guias, somado ao diário de viagem
+Gen 1–9 e da trilogia Legacy.
 
 ## Aviso
 
