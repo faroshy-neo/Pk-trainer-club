@@ -38,3 +38,8 @@ audits/
 .harness/
 icon.webp
 .xmds-icon
+
+# App Windows (.exe): o app.html exportado e o build nao sobem
+windows/app.html
+windows/dist/
+windows/*.exe

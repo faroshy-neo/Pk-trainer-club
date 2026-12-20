@@ -1,0 +1,38 @@
+{
+  "build": {
+    "appId": "co.satustudios.pktrainercenter",
+    "asar": false,
+    "copyright": "Copyright © SatuStudios",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "app.html",
+      "icon.png",
+      "icon.ico",
+      "package.json"
+    ],
+    "linux": {
+      "icon": "icon.png",
+      "target": "dir"
+    },
+    "productName": "PK Trainer Center",
+    "win": {
+      "icon": "icon.ico",
+      "target": "dir"
+    }
+  },
+  "description": "PK Trainer Center — guia de Pokémon para desktop (Windows)",
+  "devDependencies": {
+    "electron": "^36.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "main": "main.js",
+  "name": "pk-trainer-center",
+  "scripts": {
+    "dist:linux": "electron-builder --linux --x64 --dir",
+    "dist:win": "electron-builder --win --x64 --dir"
+  },
+  "version": "2.4.0"
+}
