@@ -1,7 +1,7 @@
 # PK Trainer Center — Windows (.exe)
 
-App desktop Windows (Electron) do PK Trainer Center, versão **2.4.2**,
-sincronizado com o site publicado em 2026-12-20.
+App desktop Windows (Electron) do PK Trainer Center, versão **2.5.0**,
+sincronizado com o site publicado em 2026-12-22.
 
 ## O que tem aqui
 
@@ -15,12 +15,13 @@ sincronizado com o site publicado em 2026-12-20.
 
 O `app.html` (o site exportado num arquivo único, ~38 MB) **não** fica no
 repositório; ele vai embutido no instalador publicado na release
-[v2.4.2](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.4.2).
+[v2.5.0](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.0).
 
-## Novidade da 2.4.2
+## Novidade da 2.5.0
 
-Tutorial de Day Care por jogo na aba Guias, somado ao diário de viagem
-Gen 1–9 e da trilogia Legacy.
+Curiosidades (24 cartões), 20 frases famosas de NPCs, Linha do Tempo
+da franquia (40 marcos), Calendário de eventos (27 eventos) e guia de
+Eventos antigos (12 eventos) na aba Guias.
 
 ## Aviso
 
