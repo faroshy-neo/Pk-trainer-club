@@ -1,6 +1,6 @@
 # PK Trainer Center — Windows (.exe)
 
-App desktop Windows (Electron) do PK Trainer Center, versão **2.5.0**,
+App desktop Windows (Electron) do PK Trainer Center, versão **2.5.1**,
 sincronizado com o site publicado em 2026-12-22.
 
 ## O que tem aqui
@@ -15,13 +15,12 @@ sincronizado com o site publicado em 2026-12-22.
 
 O `app.html` (o site exportado num arquivo único, ~38 MB) **não** fica no
 repositório; ele vai embutido no instalador publicado na release
-[v2.5.0](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.0).
+[v2.5.1](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.1).
 
-## Novidade da 2.5.0
+## Novidade da 2.5.1
 
-Curiosidades (24 cartões), 20 frases famosas de NPCs, Linha do Tempo
-da franquia (40 marcos), Calendário de eventos (27 eventos) e guia de
-Eventos antigos (12 eventos) na aba Guias.
+Curiosidades expandidas para 82 cartões (58 novos, incluindo as
+categorias Anime e TCG).
 
 ## Aviso
 
