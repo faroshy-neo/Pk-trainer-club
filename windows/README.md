@@ -1,7 +1,7 @@
 # PK Trainer Center — Windows (.exe)
 
-App desktop Windows (Electron) do PK Trainer Center, versão **2.5.2**,
-sincronizado com o site em 2026-12-29.
+App desktop Windows (Electron) do PK Trainer Center, versão **2.5.3**,
+sincronizado com o site em 2026-12-30.
 
 ## O que tem aqui
 
@@ -15,12 +15,12 @@ sincronizado com o site em 2026-12-29.
 
 O `app.html` (o site exportado num arquivo único, ~38 MB) **não** fica no
 repositório; ele vai embutido no instalador publicado na release
-[v2.5.2](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.2).
+[v2.5.3](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.3).
 
-## Novidade da 2.5.2
+## Novidade da 2.5.3
 
-Ícone vivo (Luxury Ball em agosto, Premier Ball em eventos, bola da
-noite à noite e Ultra rara) e barra de pesquisa no topo da aba NPCs.
+NPCs especiais recolhidos em repartições por jogo na aba NPCs,
+só abrindo ao clicar.
 
 ## Aviso
 
