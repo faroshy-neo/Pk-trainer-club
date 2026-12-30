@@ -10,16 +10,17 @@
       "main.js",
       "app.html",
       "icon.png",
-      "icon.ico",
+      "app-icon.png",
+      "app-icon.ico",
       "package.json"
     ],
     "linux": {
-      "icon": "icon.png",
+      "icon": "app-icon.png",
       "target": "dir"
     },
     "productName": "PK Trainer Center",
     "win": {
-      "icon": "icon.ico",
+      "icon": "app-icon.ico",
       "target": "dir"
     }
   },
@@ -34,5 +35,5 @@
     "dist:linux": "electron-builder --linux --x64 --dir",
     "dist:win": "electron-builder --win --x64 --dir"
   },
-  "version": "2.5.3"
+  "version": "2.5.4"
 }
