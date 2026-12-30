@@ -35,5 +35,5 @@
     "dist:linux": "electron-builder --linux --x64 --dir",
     "dist:win": "electron-builder --win --x64 --dir"
   },
-  "version": "2.5.4"
+  "version": "2.5.5"
 }
