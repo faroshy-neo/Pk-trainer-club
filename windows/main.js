@@ -34,8 +34,18 @@ function startServer() {
       res.writeHead(204);
       res.end();
     } else {
-      res.writeHead(404);
-      res.end();
+      // Serve bundled assets (game covers, dex, maps, icons, i18n) locally
+      // so the desktop app does not depend on hotlinks / network for them.
+      try {
+        const urlPath = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname);
+        const filePath = path.normalize(path.join(__dirname, urlPath));
+        if (!filePath.startsWith(__dirname + path.sep) || !fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
+          res.writeHead(404); res.end(); return;
+        }
+        const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css','.json':'application/json','.webmanifest':'application/manifest+json','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.webp':'image/webp','.svg':'image/svg+xml','.ico':'image/x-icon','.woff':'font/woff','.woff2':'font/woff2','.ttf':'font/ttf','.mp3':'audio/mpeg','.ogg':'audio/ogg'};
+        res.writeHead(200, {'Content-Type': types[path.extname(filePath).toLowerCase()] || 'application/octet-stream', 'Cache-Control':'public, max-age=86400'});
+        fs.createReadStream(filePath).pipe(res);
+      } catch (e) { res.writeHead(404); res.end(); }
     }
   });
 
