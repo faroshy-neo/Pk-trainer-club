@@ -4,13 +4,13 @@
 !include "MUI2.nsh"
 
 !define APP_NAME "PK Trainer Center"
-!define APP_VERSION "2.5.5"
+!define APP_VERSION "2.5.6"
 !define APP_PUBLISHER "SatuStudios"
 !define APP_EXE "PK Trainer Center.exe"
 !define SRC_DIR "/home/hatch/workspace/pk-trainer-club-windows/dist/win-unpacked"
 
 Name "${APP_NAME}"
-OutFile "/home/hatch/workspace/your_files/pk-trainer-club-app/PK-Trainer-Center-Setup-2.5.5.exe"
+OutFile "/home/hatch/workspace/your_files/pk-trainer-club-app/PK-Trainer-Center-Setup-2.5.6.exe"
 InstallDir "$PROGRAMFILES64\${APP_NAME}"
 InstallDirRegKey HKLM "Software\${APP_NAME}" "InstallDir"
 RequestExecutionLevel admin
