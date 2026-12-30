@@ -1,6 +1,6 @@
 # PK Trainer Center — Windows (.exe)
 
-App desktop Windows (Electron) do PK Trainer Center, versão **2.5.3**,
+App desktop Windows (Electron) do PK Trainer Center, versão **2.5.4**,
 sincronizado com o site em 2026-12-30.
 
 ## O que tem aqui
@@ -11,16 +11,18 @@ sincronizado com o site em 2026-12-30.
 - `package.json` — configuração do electron-builder (alvo Windows x64).
 - `installer.nsi` — instalador NSIS em português (atalhos no Menu Iniciar
   e na Área de Trabalho, desinstalador).
-- `icon.png` / `icon.ico` — ícone do app.
+- `app-icon.png` / `app-icon.ico` — ícone do aplicativo (quadradinho com
+  borda azul, fundo transparente fora da borda).
+- `installer-icon.png` / `installer-icon.ico` — ícone do instalador.
 
-O `app.html` (o site exportado num arquivo único, ~38 MB) **não** fica no
+O `app.html` (o site exportado num arquivo único) **não** fica no
 repositório; ele vai embutido no instalador publicado na release
-[v2.5.3](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.3).
+[v2.5.4](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.4).
 
-## Novidade da 2.5.3
+## Novidade da 2.5.4
 
-NPCs especiais recolhidos em repartições por jogo na aba NPCs,
-só abrindo ao clicar.
+Correção do ícone do aplicativo: quadradinho original com borda azul,
+sem o fundo escuro fora da borda (transparente).
 
 ## Aviso
 
