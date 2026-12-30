@@ -1,6 +1,6 @@
 # PK Trainer Center — Windows (.exe)
 
-App desktop Windows (Electron) do PK Trainer Center, versão **2.5.4**,
+App desktop Windows (Electron) do PK Trainer Center, versão **2.5.5**,
 sincronizado com o site em 2026-12-30.
 
 ## O que tem aqui
@@ -17,12 +17,14 @@ sincronizado com o site em 2026-12-30.
 
 O `app.html` (o site exportado num arquivo único) **não** fica no
 repositório; ele vai embutido no instalador publicado na release
-[v2.5.4](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.4).
+[v2.5.5](https://github.com/faroshy-neo/Pk-trainer-club/releases/tag/v2.5.5).
 
-## Novidade da 2.5.4
+## Novidade da 2.5.5
 
-Correção do ícone do aplicativo: quadradinho original com borda azul,
-sem o fundo escuro fora da borda (transparente).
+Rotom vivo: olha para os lados de vez em quando, pisca alternando ao
+clicar e mostra a carinha feliz ao entrar/sair. Ícone do aplicativo
+quadradinho de borda azul com fundo transparente fora da borda;
+instalador continua com a Pokébola.
 
 ## Aviso
 
